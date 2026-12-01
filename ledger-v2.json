@@ -1,0 +1,12 @@
+{
+  "schema_version": 2,
+  "ledger_kind": "public_observation_ledger",
+  "synthetic": false,
+  "cadence": "weekly",
+  "retention_months": 24,
+  "small_count_threshold": 1,
+  "published_at": null,
+  "window_cutoff_utc": null,
+  "applied_batches": {},
+  "weeks": {}
+}
