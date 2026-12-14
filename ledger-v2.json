@@ -5,10 +5,11 @@
   "cadence": "weekly",
   "retention_months": 24,
   "small_count_threshold": 1,
-  "published_at": "2026-12-07T08:23:13.643Z",
-  "window_cutoff_utc": "2024-12-07",
+  "published_at": "2026-12-14T14:18:23.459Z",
+  "window_cutoff_utc": "2024-12-14",
   "applied_batches": {
-    "b_91fd4d9fe1564db694a5a1ad7d5ae290": "2026-11-30"
+    "b_91fd4d9fe1564db694a5a1ad7d5ae290": "2026-11-30",
+    "b_851a4c75f92c4fedb42bde0c210087be": "2026-12-07"
   },
   "weeks": {
     "2026-11-30": {
@@ -84,6 +85,42 @@
         "expeditions": 87,
         "total_moves": 5703,
         "play_minutes": 20
+      }
+    },
+    "2026-12-07": {
+      "week_start": "2026-12-07",
+      "interest_known_total": 50,
+      "interest_suppressed_metrics": 0,
+      "discovery_known_total": 19,
+      "discovery_suppressed_metrics": 0,
+      "interest": {
+        "area_software": 8,
+        "record_software_sandwich_studio": 8,
+        "area_electronics": 1,
+        "area_ai": 4,
+        "record_ai_madpakken": 4,
+        "record_electronics_archive": 1,
+        "link_ai_madpakken_github": 3,
+        "area_lab": 2,
+        "link_sandwich_studio_github": 2,
+        "record_software_theme_park_world": 1,
+        "area_human": 1,
+        "record_human_identity": 2,
+        "record_human_linkedin": 1,
+        "record_human_github": 1,
+        "link_github_profile": 1,
+        "entry_breach_tool": 7,
+        "area_mechanical": 1,
+        "record_mechanical_archive": 1,
+        "record_lab_case_study_001": 1
+      },
+      "discovery": {
+        "ref_unknown": 13,
+        "ref_social": 2,
+        "ref_search": 4
+      },
+      "breach": {
+        "runs_submitted": "<5"
       }
     }
   }
